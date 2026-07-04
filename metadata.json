@@ -1,0 +1,6 @@
+{
+  "name": "Syed Arif Shah - AI Portfolio",
+  "description": "Interactive professional portfolio and AI Agent twin of Syed Arif Shah, BS Computer Science student and aspiring AI Engineer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
